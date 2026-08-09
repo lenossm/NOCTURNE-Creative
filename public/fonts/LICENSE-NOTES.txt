@@ -1,0 +1,5 @@
+Instrument Sans — SIL Open Font License 1.1
+Source: https://github.com/Instrument/instrument-sans / Fontsource
+IBM Plex Mono — SIL Open Font License 1.1
+Source: https://github.com/IBM/plex / Fontsource
+Downloaded: 2026-08-09
